@@ -4,6 +4,7 @@
 ## 목차
 ### Python
 - [Python01 - print 출력](Python/Python01)
+- [Python02 - 자료 타입과 연산자](Python/Python02)
 
 ### SQL
 - 준비중
