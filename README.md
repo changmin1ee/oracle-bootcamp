@@ -7,6 +7,7 @@
 - [Python02 - 자료 타입과 연산자](Python/Python02)
 - [Python03 - 조건문](Python/Python03)
 - [Python04 - 반복문](Python/Python04)
+- [Python05 - 리스트](Python/Python05)
 
 ### SQL
 - 준비중
