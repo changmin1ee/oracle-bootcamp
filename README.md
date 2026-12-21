@@ -8,6 +8,7 @@
 - [Python03 - 조건문](Python/Python03)
 - [Python04 - 반복문](Python/Python04)
 - [Python05 - 리스트](Python/Python05)
+- [Python06 - 딕셔너리](Python/Python06)
 
 ### SQL
 - 준비중
