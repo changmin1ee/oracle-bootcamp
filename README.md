@@ -9,6 +9,7 @@
 - [Python04 - 반복문](Python/Python04)
 - [Python05 - 리스트](Python/Python05)
 - [Python06 - 딕셔너리](Python/Python06)
+- [Python07 - 오류 처리](Python/Python07)
 
 ### SQL
 - 준비중
