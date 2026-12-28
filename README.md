@@ -12,6 +12,8 @@
 - [Python07 - 오류 처리](Python/Python07)
 - [Python08 - 함수](Python/Python08)
 - [Python09 - 데이터프레임(pandas)](Python/Python09)
+- [Python10 - 데이터 시각화](Python/Python10)
+- [Python11 - 데이터프레임 합치기](Python/Python11)
 
 ### SQL
 - 준비중
