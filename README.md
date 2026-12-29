@@ -15,6 +15,9 @@
 - [Python10 - 데이터 시각화](Python/Python10)
 - [Python11 - 데이터프레임 합치기](Python/Python11)
 
+### Linux
+- [Linux01 - 리눅스 설치](Linux/Linux01)
+
 ### SQL
 - 준비중
   
